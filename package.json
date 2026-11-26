@@ -1,0 +1,14 @@
+{
+  "name": "onecheck-lab-authz",
+  "version": "1.0.0",
+  "description": "Laboratório prático MVC em Node.js + Express sobre Autenticação, Autorização, Sessões e IDOR/BOLA (Grupo OneCheck - FATEC Mauá ISG022)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/test-idor.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  }
+}
